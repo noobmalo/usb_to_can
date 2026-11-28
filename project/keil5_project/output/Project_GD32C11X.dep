@@ -1,0 +1,789 @@
+Dependencies for Project 'Project', Target 'GD32C11X': (DO NOT MODIFY !)
+F (..\main.c)(0x6B04FD28)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/main.o -MD)
+I (..\systick.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdio.h)(0x5AA6413A)
+I (..\main.h)(0x6A7DB382)
+F (..\gd32c11x_it.c)(0x6B04FD93)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_it.o -MD)
+I (..\gd32c11x_it.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+I (..\main.h)(0x6A7DB382)
+I (..\systick.h)(0x6A7DB382)
+F (..\systick.c)(0x6A7DB382)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/systick.o -MD)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+I (..\systick.h)(0x6A7DB382)
+F (..\..\Firmware\CMSIS\GD\GD32C11x\Source\system_gd32c11x.c)(0x6A7DB382)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/system_gd32c11x.o -MD)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_adc.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_adc.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_bkp.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_bkp.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_can.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_can.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdlib.h)(0x5AA6413A)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_crc.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_crc.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_ctc.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_ctc.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_dac.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_dac.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_dbg.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_dbg.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_dma.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_dma.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdio.h)(0x5AA6413A)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_exmc.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_exmc.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_exti.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_exti.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_fmc.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_fmc.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_fwdgt.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_fwdgt.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_gpio.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_gpio.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_i2c.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_i2c.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_misc.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_misc.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_pmu.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_pmu.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_rcu.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_rcu.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_rtc.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_rtc.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_spi.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_spi.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_timer.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_timer.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_usart.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_usart.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\GD32C11x_standard_peripheral\Source\gd32c11x_wwdgt.c)(0x6A7DB383)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../ -I ../../Firmware/CMSIS -I ../../Firmware/CMSIS/GD/GD32C11x/Include -I ../../Firmware/GD32C11x_standard_peripheral/Include -I ../../Utilities -I ../../Utilities/LCD_Commom-I./RTE/_GD32C11X-ID:/Keil_v5/ARM/PACK/ARM/CMSIS/5.9.0/CMSIS/Core/Include-ID:/Keil_v5/ARM/PACK/GigaDevice/GD32C11x_DFP/1.6.0/Device/Include-D__UVISION_VERSION="525" -D_RTE_ -DGD32C11x -DUSE_STDPERIPH_DRIVER -DGD32C11X-o ./output/gd32c11x_wwdgt.o -MD)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_wwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\gd32c11x.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5AA6413A)
+I (..\..\Firmware\CMSIS\cmsis_version.h)(0x6A7DB382)
+I (..\..\Firmware\CMSIS\cmsis_compiler.h)(0x6A7DB382)
+I (D:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x626F4ADE)
+I (..\..\Firmware\CMSIS\GD\GD32C11x\Include\system_gd32c11x.h)(0x6A7DB382)
+I (..\gd32c11x_libopt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rcu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_adc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_can.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_crc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_ctc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dac.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dbg.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_dma.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exti.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fmc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_fwdgt.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_gpio.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_i2c.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_pmu.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_bkp.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_rtc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_spi.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_timer.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_usart.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_misc.h)(0x6A7DB382)
+I (..\..\Firmware\GD32C11x_standard_peripheral\Include\gd32c11x_exmc.h)(0x6A7DB382)
+F (..\..\Firmware\CMSIS\GD\GD32C11x\Source\ARM\startup_gd32c11x.s)(0x6A7DB382)(--cpu Cortex-M4.fp -g --pd "__MICROLIB SETA 1"-I.\RTE\_GD32C11X-ID:\Keil_v5\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil_v5\ARM\PACK\GigaDevice\GD32C11x_DFP\1.6.0\Device\Include--pd "__UVISION_VERSION SETA 525"--pd "_RTE_ SETA 1"--pd "GD32C11x SETA 1"--list .\list\startup_gd32c11x.lst--xref -o .\output\startup_gd32c11x.o--depend .\output\startup_gd32c11x.d)
+F (..\readme.txt)(0x6A7DB382)()

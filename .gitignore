@@ -1,0 +1,22 @@
+# Keil MDK 编译生成的文件
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# Keil 用户界面布局文件（因人而异，不上传）
+*.uvguix.*
+*.scvd
+JLinkLog.txt
+
+# 其他临时文件
+*.bak
+*.tmp
+.DS_Store
