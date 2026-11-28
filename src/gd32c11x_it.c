@@ -38,6 +38,11 @@ OF SUCH DAMAGE.
 
 #include "gd32c11x_it.h"
 #include "systick.h"
+#include "usbd_core.h"
+#include "drv_usbd_int.h"
+
+/* 声明在 main.c 里定义的全局 USB 设备句柄 */
+extern usb_dev usb_device;
 
 /*!
  * @brief      处理不可屏蔽中断 (NMI) 异常
@@ -167,3 +172,12 @@ void USBD_LP_CAN0_RX0_IRQHandler(void)
     usb_cdc_irq_handler();
 }
 */
+/*!
+ * @brief      USBFS 中断服务函数
+ * @details    调用底层库的 USB 中断处理逻辑
+ */
+void USBFS_IRQHandler(void)
+{   
+    /* 调用底层库的中断处理 */
+    usbd_isr(&usb_device);
+}

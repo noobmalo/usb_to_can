@@ -57,6 +57,9 @@ void bsp_clock_init(void)
     while (RCU_SCSS_PLL != rcu_system_clock_source_get()) {
     }
 
+		/* 配置 USB 时钟分频：120MHz / 2.5 = 48MHz */
+    rcu_usb_clock_config(RCU_CKUSB_CKPLL_DIV2_5);
+		
     /* 7. 更新系统全局时钟变量 (极其重要！) */
     SystemCoreClockUpdate();
 }

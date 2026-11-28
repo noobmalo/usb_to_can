@@ -340,7 +340,7 @@
               <MiscControls></MiscControls>
               <Define>USE_STDPERIPH_DRIVER,GD32C11X</Define>
               <Undefine></Undefine>
-              <IncludePath>..\;..\..\firmware\GD32C11x_standard_peripheral\inc;..\..\firmware\CMSIS\device\GD32C11x\Include;..\..\bsp\inc</IncludePath>
+              <IncludePath>..\..\firmware\GD32C11x_standard_peripheral\inc;..\..\firmware\CMSIS\device\GD32C11x\Include;..\..\bsp\inc;..\..\middleware\usb_device\inc;..\..\middleware\usb_class\inc;..\..\middleware\usb_drivers\inc;..\..\inc</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -387,17 +387,17 @@
             <File>
               <FileName>gd32c11x_it.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\gd32c11x_it.c</FilePath>
+              <FilePath>..\..\src\gd32c11x_it.c</FilePath>
             </File>
             <File>
               <FileName>main.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\main.c</FilePath>
+              <FilePath>..\..\src\main.c</FilePath>
             </File>
             <File>
               <FileName>systick.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\systick.c</FilePath>
+              <FilePath>..\..\src\systick.c</FilePath>
             </File>
           </Files>
         </Group>
@@ -539,6 +539,11 @@
               <FileType>1</FileType>
               <FilePath>..\..\bsp\src\bsp_clock.c</FilePath>
             </File>
+            <File>
+              <FileName>bsp_usb.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\bsp\src\bsp_usb.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
@@ -563,6 +568,56 @@
         </Group>
         <Group>
           <GroupName>middleware</GroupName>
+        </Group>
+        <Group>
+          <GroupName>usb_drivers</GroupName>
+          <Files>
+            <File>
+              <FileName>drv_usb_core.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\middleware\usb_drivers\src\drv_usb_core.c</FilePath>
+            </File>
+            <File>
+              <FileName>drv_usb_dev.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\middleware\usb_drivers\src\drv_usb_dev.c</FilePath>
+            </File>
+            <File>
+              <FileName>drv_usbd_int.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\middleware\usb_drivers\src\drv_usbd_int.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>usb_device</GroupName>
+          <Files>
+            <File>
+              <FileName>usbd_core.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\middleware\usb_device\src\usbd_core.c</FilePath>
+            </File>
+            <File>
+              <FileName>usbd_enum.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\middleware\usb_device\src\usbd_enum.c</FilePath>
+            </File>
+            <File>
+              <FileName>usbd_transc.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\middleware\usb_device\src\usbd_transc.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>usb_class</GroupName>
+          <Files>
+            <File>
+              <FileName>usbd_winusb.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\middleware\usb_class\src\usbd_winusb.c</FilePath>
+            </File>
+          </Files>
         </Group>
         <Group>
           <GroupName>::CMSIS</GroupName>

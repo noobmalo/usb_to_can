@@ -26,8 +26,16 @@
 ".\output\gd32c11x_wwdgt.o"
 ".\output\bsp_led.o"
 ".\output\bsp_clock.o"
+".\output\bsp_usb.o"
 ".\output\startup_gd32c11x.o"
 ".\output\system_gd32c11x.o"
+".\output\drv_usb_core.o"
+".\output\drv_usb_dev.o"
+".\output\drv_usbd_int.o"
+".\output\usbd_core.o"
+".\output\usbd_enum.o"
+".\output\usbd_transc.o"
+".\output\usbd_winusb.o"
 --library_type=microlib --strict --scatter ".\output\usb_to_can.sct"
 --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
 --info sizes --info totals --info unused --info veneers
