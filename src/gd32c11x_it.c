@@ -40,9 +40,13 @@ OF SUCH DAMAGE.
 #include "systick.h"
 #include "usbd_core.h"
 #include "drv_usbd_int.h"
+#include "bsp_can.h"
 
-/* 声明在 main.c 里定义的全局 USB 设备句柄 */
-extern usb_dev usb_device;
+/*!
+ * @brief      全局 USB 设备句柄 (定义在 main.c)
+ * @details    供 USBFS 中断服务函数使用
+ */
+extern usb_core_driver usb_device;
 
 /*!
  * @brief      处理不可屏蔽中断 (NMI) 异常
@@ -153,31 +157,41 @@ void SysTick_Handler(void)
 }
 
 /* =========================================================================
- * 外设中断预留位（等后续开发 CAN、USB 时取消注释并调用对应处理函数）
+ * 外设中断服务函数
  * ========================================================================= */
 
-/*
+/*!
+ * @brief      CAN0 接收 FIFO0 中断服务函数
+ * @details    薄壳，只调用 BSP 层的处理函数
+ * @param[in]  none
+ * @param[out] none
+ * @return     无
+ */
 void CAN0_RX0_IRQHandler(void)
 {
     bsp_can0_rx_irq_handler();
 }
 
+/*!
+ * @brief      CAN1 接收 FIFO0 中断服务函数
+ * @details    薄壳，只调用 BSP 层的处理函数
+ * @param[in]  none
+ * @param[out] none
+ * @return     无
+ */
 void CAN1_RX0_IRQHandler(void)
 {
     bsp_can1_rx_irq_handler();
 }
 
-void USBD_LP_CAN0_RX0_IRQHandler(void)
-{
-    usb_cdc_irq_handler();
-}
-*/
 /*!
- * @brief      USBFS 中断服务函数
+ * @brief      USBFS 全局中断服务函数
  * @details    调用底层库的 USB 中断处理逻辑
+ * @param[in]  none
+ * @param[out] none
+ * @return     无
  */
 void USBFS_IRQHandler(void)
-{   
-    /* 调用底层库的中断处理 */
+{
     usbd_isr(&usb_device);
 }

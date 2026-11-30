@@ -340,7 +340,7 @@
               <MiscControls></MiscControls>
               <Define>USE_STDPERIPH_DRIVER,GD32C11X</Define>
               <Undefine></Undefine>
-              <IncludePath>..\..\firmware\GD32C11x_standard_peripheral\inc;..\..\firmware\CMSIS\device\GD32C11x\Include;..\..\bsp\inc;..\..\middleware\usb_device\inc;..\..\middleware\usb_class\inc;..\..\middleware\usb_drivers\inc;..\..\inc</IncludePath>
+              <IncludePath>..\..\firmware\GD32C11x_standard_peripheral\inc;..\..\firmware\CMSIS\device\GD32C11x\Include;..\..\bsp\inc;..\..\middleware\usb_device\inc;..\..\middleware\usb_class\inc;..\..\middleware\usb_drivers\inc;..\..\inc;..\..\middleware\can_protocol\inc</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -543,6 +543,11 @@
               <FileName>bsp_usb.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\..\bsp\src\bsp_usb.c</FilePath>
+            </File>
+            <File>
+              <FileName>bsp_can.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\bsp\src\bsp_can.c</FilePath>
             </File>
           </Files>
         </Group>

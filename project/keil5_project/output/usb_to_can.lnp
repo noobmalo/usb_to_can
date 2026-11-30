@@ -27,6 +27,7 @@
 ".\output\bsp_led.o"
 ".\output\bsp_clock.o"
 ".\output\bsp_usb.o"
+".\output\bsp_can.o"
 ".\output\startup_gd32c11x.o"
 ".\output\system_gd32c11x.o"
 ".\output\drv_usb_core.o"
